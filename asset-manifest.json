@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Text-formatter/static/css/main.f855e6bc.css",
+    "main.js": "/Text-formatter/static/js/main.9649188d.js",
+    "static/js/453.746097d6.chunk.js": "/Text-formatter/static/js/453.746097d6.chunk.js",
+    "index.html": "/Text-formatter/index.html",
+    "main.f855e6bc.css.map": "/Text-formatter/static/css/main.f855e6bc.css.map",
+    "main.9649188d.js.map": "/Text-formatter/static/js/main.9649188d.js.map",
+    "453.746097d6.chunk.js.map": "/Text-formatter/static/js/453.746097d6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.9649188d.js"
+  ]
+}
